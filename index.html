@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <header class="navbar">
+    <div class="logo">UZAUTO SALON</div>
+    <nav>
+        <a href="#modellar">Avtomobillar</a>
+        <a href="#servislar">Xizmatlar</a>
+        <a href="#ariza">Buyurtma</a>
+        <a href="#dilerlar">Filiallar</a>
+    </nav>
+</header>
+<section class="hero" style="background-image: url('521b02cada2336a921f6ac96e52bfdb9.png');">
+    <h1>O'zingizga mos avtomobilni tanlang</h1>
+    <p>Rasmiy avtosalon xizmatlari va qulay shartnomalar.</p>
+    <a href="#ariza" class="btn">Buyurtma berish</a>
+</section>
+<section id="modellar" class="section">
+    <h2>Avtomobillar katalogi</h2>
+    <div class="grid-3">
+        <div class="card">
+            <img src="gentra.jpg" alt="Chevrolet Gentra">
+            <h3>Chevrolet Gentra</h3>
+            <p>1.5 L (106 o.k.) | AT</p>
+            <p class="price">169 000 000 so'm</p>
+            <button onclick="modelTanlash('Chevrolet Gentra')">Tanlash</button>
+        </div>
+        <div class="card">
+            <img src="5251552243805268081_121.jpg" alt="Chevrolet Cobalt">
+            <h3>Chevrolet Cobalt</h3>
+            <p>1.5 L (106 o.k.) | AT</p>
+            <p class="price">147 916 000 so'm</p>
+            <button onclick="modelTanlash('Chevrolet Cobalt')">Tanlash</button>
+        </div>
+        <div class="card">
+            <img src="onix new.jpg" alt="Chevrolet Onix">
+            <h3>Chevrolet Onix</h3>
+            <p>1.2 Turbo (132 o.k.) | AT</p>
+            <p class="price">176 900 000 so'm</p>
+            <button onclick="modelTanlash('Chevrolet Onix')">Tanlash</button>
+        </div>
+        <div class="card">
+            <img src="tracker 2.jpg" alt="Chevrolet Tracker 2">
+            <h3>Chevrolet Tracker 2</h3>
+            <p>1.2 Turbo (132 o.k.) | AT</p>
+            <p class="price">215 951 000 so'm</p>
+            <button onclick="modelTanlash('Chevrolet Tracker 2')">Tanlash</button>
+        </div>
+        <div class="card">
+            <img src="m2.jpg" alt="Chevrolet Malibu 2">
+            <h3>Chevrolet Malibu 2</h3>
+            <p>2.0 Turbo (253 o.k.) | AT</p>
+            <p class="price">419 000 000 so'm</p>
+            <button onclick="modelTanlash('Chevrolet Malibu 2')">Tanlash</button>
+        </div>
+        <div class="card">
+            <img src="captiva .jpg" alt="Chevrolet Captiva Restaling 4">
+            <h3>Chevrolet Captiva Restaling 4</h3>
+            <p>3.2L v6 (149 o.k.) | CVT</p>
+            <p class="price">299 900 000 so'm</p>
+            <button onclick="modelTanlash('Chevrolet Captiva Restaling 4')">Tanlash</button>
+        </div>
+    </div>
+</section>
+<section id="servislar" class="section gray-bg">
+    <h2>Xizmatlar</h2>
+    <div class="grid-4">
+        <div class="box">
+            <h3>Test-drayv</h3>
+            <p>Avtomobilni sinovdan o'tkazing.</p>
+        </div>
+        <div class="box">
+            <h3>Kafolat</h3>
+            <p>Rasmiy servis va ehtiyot qismlar.</p>
+        </div>
+        <div class="box">
+            <h3>Avtokredit</h3>
+            <p>Qulay muddatli to'lov shartlari.</p>
+        </div>
+        <div class="box">
+            <h3>Trade-In</h3>
+            <p>Eski mashinani yangisiga almashtirish.</p>
+        </div>
+    </div>
+</section>
+<section id="ariza" class="section">
+    <h2>Ariza qoldirish</h2>
+    <form id="forma">
+        <select id="shahar">
+            <option value="Toshkent">Toshkent</option>
+            <option value="Samarqand">Samarqand</option>
+            <option value="Buxoro">Buxoro</option>
+            <option value="Andijon">Andijon</option>
+            <option value="Farg'ona">Farg'ona</option>
+        </select>
+        <select id="model">
+            <option value="Chevrolet Gentra">Chevrolet Gentra</option>
+            <option value="Chevrolet Cobalt">Chevrolet Cobalt</option>
+            <option value="Chevrolet Onix">Chevrolet Onix</option>
+            <option value="Chevrolet Tracker 2">Chevrolet Tracker 2</option>
+            <option value="Chevrolet Malibu 2">Chevrolet Malibu 2</option>
+            <option value="Chevrolet Captiva Restaling 4">Chevrolet Captiva Restaling 4</option>
+        </select>
+        <input type="text" id="ism" placeholder="Ismingiz" required>
+        <input type="tel" id="tel" placeholder="Telefon raqamingiz" required>
+        <button type="submit">Yuborish</button>
+    </form>
+    <p id="natija"></p>
+</section>
+<section id="dilerlar" class="section gray-bg">
+    <h2>Filiallar</h2>
+    <div class="grid-2">
+        <div class="card">
+            <h3>Sergeli filiali</h3>
+            <p>THAY, Sergeli tumani</p>
+            <p>+998 78 141 77 77</p>
+        </div>
+        <div class="card">
+            <h3>Bektemir filiali</h3>
+            <p>Husayn Boyqaro ko'chasi, Bektemir tumani</p>
+            <p>+998 71 200 77 77</p>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>UzAuto Salon | 09:00 - 19:00</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
